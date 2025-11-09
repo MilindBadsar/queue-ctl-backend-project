@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "id": "d9ea4a5d-a8b0-48ed-87b8-51754685d9bd",
+      "command": "echo Hello from the queue",
+      "state": "pending",
+      "attempts": 0,
+      "max_retries": 3,
+      "created_at": "2025-11-09T12:21:37.808Z",
+      "updated_at": "2025-11-09T12:21:37.809Z"
+    },
+    {
+      "id": "f665935a-1a1c-45a3-8d3a-a6fe9f37ed3f",
+      "command": "echo hello",
+      "state": "pending",
+      "attempts": 0,
+      "max_retries": 3,
+      "created_at": "2025-11-09T12:28:17.341Z",
+      "updated_at": "2025-11-09T12:28:17.341Z"
+    }
+  ],
+  "config": {
+    "max-retries": 3,
+    "backoff-base": 2
+  }
+}
